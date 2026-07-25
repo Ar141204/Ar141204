@@ -1,6 +1,6 @@
 <h1 align="center">Hey Buddy! I'm <span style="display: inline-block; animation: wave 1s infinite">👋</span> Rahman</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&width=600&lines=Software Developer+|Full-Stack+Developer+|+ML+Enthusiast;Passionate+Tech+Learner;Exploring+System+Design+&+Cloud" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&width=600&lines=Software Developer+|=Full-Stack+Developer+|+ML+Enthusiast;Passionate+Tech+Learner;Exploring+System+Design+&+Cloud" />
 </p>
 
 ---
