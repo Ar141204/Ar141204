@@ -1,6 +1,6 @@
 <h1 align="center">Hey Buddy! I'm <span style="display: inline-block; animation: wave 1s infinite">👋</span> Rahman</h1>
 <p align="center">
- <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&width=600&lines=Software+Developer+%7C+Full-Stack+Developer+%7C+ML+Enthusiast;Passionate+Tech+Learner;Exploring+System+Design+%26+Cloud" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&width=600&lines=Software+Developer;Full-Stack+Developer+%7C+ML+Enthusiast" />
 </p>
 
 ---
@@ -53,12 +53,14 @@
 ---
 
 ## 📊 GitHub Stats & Contributions
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ar141204&show_icons=true&theme=transparent&hide_border=true" />
-  <br>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ar141204&theme=transparent&hide_border=true&layout=compact" />
-</div>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ar141204&theme=transparent&hide_border=true" height="180em" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ar141204&theme=github-compact&hide_border=true&area=true" />
+</p>
 ---
 
 ## 📖 Currently Learning
