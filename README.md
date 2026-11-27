@@ -1,96 +1,95 @@
+<!-- Animated Neon Cyberpunk Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0A192F,100:00FDCF&height=180&section=header&text=Hey%20Buddy!%20I'm%20Rahman%20👋&fontSize=36&fontColor=00FDCF&fontAlignY=38&desc=B.Tech%20CSE%20Graduate%20(2026)%20|%20Full-Stack%20&%20AI%20Engineer%20|%20Patent%20Inventor&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=800&size=34&duration=2500&pause=1000&color=00FDCF&center=true&vCenter=true&width=750&height=60&lines=HEY+BUDDY!+I'M+ABDUL+RAHMAN+M+%F0%9F%91%8B;B.TECH+CSE+'26+%E2%80%A2+PATENT+INVENTOR" alt="Header Banner" />
 </div>
 
+<!-- Live Animated Typing Terminal (Fixed Height = 105 so nothing clips) -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FDCF&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%7C+AI+%26+ML+Engineer;Co-Founder+%40+Vyntrix+Technologies;Patent+Inventor+%E2%80%A2+Hybrid+LLM+%26+Web+Verification;Building+Intelligent+Automations+%26+Scalable+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=E2E8F0&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=105&lines=%3E+Co-Founder+%40+Vyntrix+Technologies+%7C+AI+Systems+Architect;%3E+Full-Stack+Engineer+(React+%E2%80%A2+FastAPI+%E2%80%A2+Node.js+%E2%80%A2+AI%2FML);%3E+Code.+Debug.+Automate.+Optimize.+Repeat!+%F0%9F%9A%80" alt="Animated Terminal" />
 </p>
 
+<!-- Interactive Social & Portfolio Dock -->
 <p align="center">
   <a href="https://new-portfolio-one-blush.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/3D_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00FDCF" alt="Portfolio" />
+    <img src="https://img.shields.io/static/v1?label=3D%20PORTFOLIO&message=LAUNCH%20LIVE&color=00FDCF&labelColor=000000&style=for-the-badge" alt="3D Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/rahman141204" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FDCF" alt="LinkedIn" />
+    <img src="https://img.shields.io/static/v1?label=LINKEDIN&message=CONNECT&color=0A66C2&labelColor=000000&style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:rahman14122004@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-000000?style=for-the-badge&logo=gmail&logoColor=00FDCF" alt="Email" />
+    <img src="https://img.shields.io/static/v1?label=EMAIL&message=SAY%20HELLO&color=EA4335&labelColor=000000&style=for-the-badge" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Ar141204&label=PROFILE+VIEWS&color=00fdcf&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Ar141204&label=PROFILE+VIEWS&color=00fdcf&style=for-the-badge" alt="Views" />
 </p>
 
 ---
 
-## 🌟 About Me
+### ⚡ Interactive Mission Control *(Click any module to expand)*
 
-- 🎓 **B.Tech Graduate in Computer Science & Engineering (2026 Batch)** from **Hindustan Institute of Technology and Science, Chennai** *(CGPA: 8.5/10)*
-- 🚀 **Co-Founder at Vyntrix Technologies** — architecting AI-powered document forensics and financial fraud detection systems
-- 📜 **Published Patent Inventor** *(Indian Patent App. No. 202641046843)* for hybrid local LLM inference and real-time web citation verification
-- 💻 Passionate about **Full-Stack Engineering, AI/ML Systems, Intelligent Automations, and System Architecture**
-- ⚡ Previously led the AI division remotely as **AI Lead Intern at Kutty Pixel Inc. (Canada)** and completed an IT & SQL internship at **TNPL**
-- 🔥 Focused on **shipping production-grade apps**, mastering **System Design & Networking**, and streamlining workflows with AI
+<details open>
+  <summary><b>👨‍💻 01 // WHO_AM_I.json — Education, Startup & Patent</b></summary>
+  <br/>
 
----
-
-## 🛠️ Tech Stack & Arsenal
-
-### ⚡ Languages & Frameworks
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,fastapi,django,html,css,tailwind,linux,git,github,docker,vercel&theme=dark" />
-</p>
-
-### 🧠 AI, Automation & Databases
-<p align="center">
-  <img src="https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=00FDCF" />
-  <img src="https://img.shields.io/badge/YOLOv8_%26_Computer_Vision-000000?style=flat-square&logo=opencv&logoColor=00FDCF" />
-  <img src="https://img.shields.io/badge/LLM_Inference_%26_RAG-000000?style=flat-square&logo=huggingface&logoColor=00FDCF" />
-  <img src="https://img.shields.io/badge/n8n_%26_Make_Automations-000000?style=flat-square&logo=n8n&logoColor=00FDCF" />
-  <img src="https://img.shields.io/badge/PostgreSQL_%26_SQL-000000?style=flat-square&logo=postgresql&logoColor=00FDCF" />
-  <img src="https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=00FDCF" />
-  <img src="https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=00FDCF" />
-</p>
-
----
-
-## 🏗️ Featured Builds & Highlights
-
-- 🛡️ **VeriVault** — Financial document forensic audit platform built with FastAPI, PyMuPDF, and Error Level Analysis (ELA) to detect tampering and metadata anomalies.
-- 🧠 **Intelligen AI** — Hybrid privacy-preserving content generation framework pairing local LLM inference with real-time web verification.
-- 🚦 **Traffic Density Analyzer** — Real-time computer vision pipeline powered by Python, YOLOv8, and Flask for intelligent traffic monitoring.
-- 🌐 **Interactive 3D Portfolio** — High-contrast, animated personal web experience deployed at [new-portfolio-one-blush.vercel.app](https://new-portfolio-one-blush.vercel.app/).
-
----
-
-## 🚀 Focus Areas & What I'm Exploring
-
-- 🖥️ **Full-Stack Product Engineering** — Crafting sleek, responsive frontends with **React & TypeScript** backed by fast **FastAPI & Node.js** APIs
-- 🤖 **Applied AI & Agentic Workflows** — Building local/hybrid LLM pipelines, document forensics, and automated workflows with **n8n & Make**
-- 🌐 **Computer Networking & Cloud** — Deepening fundamentals in **CCNA networking, Linux (Ubuntu), Docker**, and modern cloud deployments
-- 🏗️ **System Design & Scalability** — Designing resilient architectures and writing clean, maintainable code
-
----
-
-## 📊 GitHub Telemetry & Contributions
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ar141204&show_icons=true&bg_color=000000&title_color=00FDCF&text_color=E2E8F0&icon_color=00FDCF&border_color=00FDCF&hide_border=false" height="170em" />
-  <img src="https://streak-stats.demolab.com?user=Ar141204&background=000000&ring=00FDCF&fire=00FDCF&currStreakLabel=00FDCF&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&border=00FDCF" height="170em" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ar141204&bg_color=000000&color=00FDCF&line=00FDCF&point=FFFFFF&area=true&area_color=00FDCF&hide_border=false&border_color=00FDCF" width="100%" />
-</p>
-
----
-
-## ⚡ Quick Terminal Snapshot
-
-```python
-developer = {
-    "name": "Abdul Rahman M",
-    "education": "B.Tech CSE — Class of 2026 (HITS, Chennai)",
-    "roles": ["Full-Stack & AI Engineer", "Co-Founder @ Vyntrix Technologies"],
-    "patent": "Indian Patent App. No. 202641046843",
-    "core_stack": ["Python", "TypeScript", "React", "FastAPI", "Node.js", "SQL", "Docker"],
-    "motto": "Code. Debug. Automate. Optimize. Repeat! 💻"
+```json
+{
+  "developer": "Abdul Rahman M",
+  "degree": "B.Tech in Computer Science & Engineering (2026 Batch)",
+  "alma_mater": "Hindustan Institute of Technology and Science, Chennai (8.5 CGPA)",
+  "ventures": "Co-Founder @ Vyntrix Technologies (AI Document Forensics & Fraud Systems)",
+  "patent": "Published Indian Patent App. No. 202641046843 — Hybrid Local LLM & Live Web Citation Verification",
+  "previous_experience": [
+    "AI Lead Intern @ Kutty Pixel Inc. (Ontario, Canada) — AI Infrastructure & n8n/Make Workflows",
+    "IT & SQL Intern @ Tamil Nadu Newsprint and Papers Limited (TNPL)",
+    "Chief Advisor @ Blue Screen Programming Club | Runner-Up @ Intellithon 24-Hr Hackathon"
+  ]
 }
+```
+</details>
+
+<details>
+  <summary><b>🏗️ 02 // ACTIVE_BUILDS.md — Flagship Engineering Projects</b></summary>
+  <br/>
+
+| Status | Project | Tech Stack | What It Does |
+| :---: | :--- | :--- | :--- |
+| `🚧 DEV` | **🛡️ VeriVault** | `FastAPI` • `PyMuPDF` • `NumPy ELA` • `React` | AI-powered financial document forensic console detecting PDF tampering, metadata anomalies & math mismatches |
+| `✅ LIVE` | **🧠 Intelligen AI** | `Local LLMs` • `Web RAG` • `Python` | Patented privacy-preserving hybrid inference framework pairing local models with real-time web verification |
+| `✅ LIVE` | **🚦 Traffic Density Analyzer** | `Python` • `YOLOv8` • `Flask` | Real-time computer vision pipeline for multi-lane vehicle detection and congestion scoring |
+| `✅ LIVE` | **🌐 3D Interactive Portfolio** | `React` • `Three.js` • `Vercel` | Animated dark-mode 3D personal web showcase ([Visit Live](https://new-portfolio-one-blush.vercel.app/)) |
+
+</details>
+
+<details>
+  <summary><b>🛠️ 03 // TECH_ARSENAL.sh — Interactive Stack & Tools</b></summary>
+  <br/>
+  <p align="center">
+    <a href="https://skillicons.dev">
+      <img src="https://skillicons.dev/icons?i=python,ts,js,react,nodejs,fastapi,django,html,css,tailwind,linux,git,github,docker,postgres,supabase,mongodb,vercel&perline=9&theme=dark" />
+    </a>
+  </p>
+  <ul>
+    <li><b>AI & Automation:</b> Local LLMs, RAG Pipelines, YOLOv8, OpenCV, PyMuPDF, n8n, Make</li>
+    <li><b>Networking & Infra:</b> CCNA Networking Fundamentals, Linux (Ubuntu), Docker, Cloud Deployments</li>
+  </ul>
+</details>
+
+---
+
+### 🐍 Live Contribution Activity & Telemetry
+
+<!-- Animated Activity Graph -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ar141204&bg_color=000000&color=00FDCF&line=00FDCF&point=FFFFFF&area=true&area_color=00FDCF&hide_border=false&border_color=00FDCF" width="100%" alt="Contribution Graph" />
+</p>
+
+<!-- Streak & Stats Side-by-Side -->
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ar141204&background=000000&ring=00FDCF&fire=00FDCF&currStreakLabel=00FDCF&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&border=00FDCF" height="175" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ar141204&theme=tokyonight" height="175" alt="Profile Summary" />
+</p>
+
+---
+
+<div align="center">
+  <sub>⚡ <b>"Code. Debug. Automate. Optimize. Repeat!"</b> — Crafted by Abdul Rahman M</sub>
+</div>
